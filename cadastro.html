@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Revista Ghibli: Cadastro</title>
+    <link href="https://fonts.googleapis.com/css2?family=Merriweather:wght@400;700&family=Quicksand:wght@400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header class="navbar">
+        <div class="logo">REVISTA GHIBLI</div>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li class="dropdown-container">
+                    <a href="catalogo.html" class="dropdown-btn">Catálogo ▼</a>
+                    <div class="dropdown-content">
+                        <a href="catalogo.html#filmes">Filmes</a>
+                        <a href="catalogo.html#personagens">Personagens</a>
+                    </div>
+                </li>
+                <li><a href="loja.html">Loja</a></li>
+                <li><a href="cadastro.html">Cadastro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="cadastro" class="content-section light-bg">
+        <h2>Junte-se ao Fã Clube!</h2>
+        <p class="subtitle">Receba novidades e mergulhe ainda mais no universo Ghibli.</p>
+        <form class="cadastro-form" id="cadastroForm">
+            
+    <div class="form-row">
+        
+        <div class="form-group">
+            <label for="nome">Nome Completo:</label>
+            <input type="text" id="nome" name="nome" required>
+        </div>
+        
+        <div class="form-group small-input">
+            <label for="idade">Idade:</label>
+            <input type="number" id="idade" name="idade" min="1" max="120" required>
+        </div>
+        
+        <div class="form-group">
+            <label for="email">E-mail:</label>
+            <input type="email" id="email" name="email" required>
+        </div>
+    
+    </div>
+    
+    <div class="form-group">
+        <label for="endereco">Endereço (Opcional):</label>
+        <input type="text" id="endereco" name="endereco">
+    </div>
+
+    <div class="form-group">
+        <label for="preferencias">Preferências Ghibli (Opcional):</label>
+        <textarea id="preferencias" name="preferencias" rows="4" placeholder="Qual seu filme ou personagem favorito?"></textarea>
+    </div>
+
+    <div class="form-buttons">
+        <button type="submit" class="btn-primary">Salvar e Enviar</button>
+        <button type="reset" class="btn-secondary">Apagar Formulário</button>
+    </div>
+
+</form>
+    </section>
+
+    <br><br>
+    <footer>
+        <p>&copy; 2024 Revista Ghibli Fan Magazine. Feito com magia Ghibli.</p>
+    </footer>
+    
+    <script src="script.js"></script>
+
+</body>
+</html>
